@@ -198,3 +198,8 @@
     letter-spacing: var(--tracking-normal);
   }
 }
+
+/* Smooth in-page navigation */
+html {
+  scroll-behavior: smooth;
+}

@@ -5,27 +5,46 @@ export async function getProjects(): Promise<Project[]> {
   return [
     {
       id: "1",
-      title: "E-Commerce Platform",
-      description: "A full-featured e-commerce platform built with Next.js, featuring product catalog, shopping cart, and payment integration.",
-      tags: ["Next.js", "TypeScript", "Stripe", "PostgreSQL", "Tailwind CSS"],
-      githubLink: "https://github.com/yourname/ecommerce",
-      previewLink: "https://ecommerce-demo.com",
+      title: "SKY PAY - Sports Mobile Platform",
+      description:
+        "It is a sports-focused mobile payment + engagement platform used in apps or regional services.",
+      tags: ["React Native", "JavaScript", "REST APIs", "backend services"],
+      previewLink: "https://skypayglobal.net/",
     },
     {
       id: "2",
-      title: "Task Management App",
-      description: "A collaborative task management application with real-time updates, user authentication, and team collaboration features.",
-      tags: ["React", "Node.js", "Socket.io", "MongoDB", "JWT"],
-      githubLink: "https://github.com/yourname/tasks",
-      previewLink: "https://tasks-app.com",
+      title: "WE SOLO - Travel Mobile Application",
+      description:
+        "WE SOLO – Travel Mobile Application is a real mobile app focused on solo travel + social connection while traveling.",
+      tags: [
+        "React Native",
+        "JavaScript",
+        "TypeScript",
+        "REST APIs",
+        "API integration",
+        "backend services",
+        "payment gateway integration",
+      ],
+      previewLink: "https://apps.apple.com/ve/app/we-solo/id1466959872",
     },
     {
       id: "3",
-      title: "Portfolio Website",
-      description: "A modern portfolio built with Next.js and Tailwind CSS, showcasing projects and experience with a clean design.",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-      githubLink: "https://github.com/yourname/portfolio",
-      previewLink: "https://yourportfolio.com",
+      title: "KNOW YOUR TRADE - Construction SaaS Platform",
+      description:
+        "A digital system for managing construction workers, compliance, and site operations in one platform.",
+      tags: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Microservices architecture",
+        "PostgreSQL / MySQL",
+        "AWS",
+        "Docker",
+        "CI/CD pipelines",
+        "Vercel",
+      ],
+      previewLink: "https://knowyourtrade.com.au/",
     },
   ]
 }

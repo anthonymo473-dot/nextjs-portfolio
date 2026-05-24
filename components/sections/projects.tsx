@@ -11,7 +11,7 @@ export function Projects({ projects }: ProjectsProps) {
   }
 
   return (
-    <section className="animate-in fade-in slide-in-from-bottom-4 fill-mode-backwards space-y-6 delay-500 duration-500">
+    <section id="projects" className="animate-in fade-in slide-in-from-bottom-4 fill-mode-backwards space-y-6 delay-500 duration-500">
       <h2 className="text-foreground flex items-center gap-3 text-2xl font-bold tracking-tight">
         <div className="bg-foreground h-6 w-1 rounded-full" />
         Projects
