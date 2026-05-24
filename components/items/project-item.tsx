@@ -1,10 +1,12 @@
 import { Project } from "@/lib/notion/types"
 import { ExternalLink, Github } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image";
 import { Badge } from "../ui/badge"
 import { Button } from "../ui/button"
 
 export function ProjectItem({
+  id,
   title,
   description,
   tags,
@@ -14,14 +16,9 @@ export function ProjectItem({
   return (
     <div className="flex flex-col overflow-hidden rounded-3xl border border-border bg-background/90 shadow-sm md:flex-row md:gap-4">
       <div className="relative flex h-56 items-center justify-center overflow-hidden rounded-t-3xl border-b border-border bg-muted/70 p-4 dark:bg-slate-950/70 md:h-auto md:w-1/2 md:rounded-l-3xl md:rounded-tr-none md:border-r md:border-b-0">
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-200 to-slate-300 opacity-95 dark:from-slate-900 dark:via-slate-800 dark:to-slate-700" />
+        <div className="absolute inset-0 bg-gradient-to-br  opacity-95 " />
         <div className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-3 text-center text-slate-950 dark:text-slate-100">
-          <div className="rounded-2xl border border-white/40 bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-slate-900 shadow-sm dark:border-slate-700 dark:bg-slate-950/80 dark:text-slate-100">
-            Project Preview
-          </div>
-          <div className="max-w-[80%] text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-            Visual placeholder for the project image or screenshot.
-          </div>
+          <Image src={`/images/${id}.jpg`} alt={title} className="rounded-lg h-full w-full object-cover"  width={400} height={300}/>
         </div>
       </div>
 

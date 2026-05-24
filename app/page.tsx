@@ -1,6 +1,7 @@
 import { About } from "@/components/sections/about"
 import { ExperienceSection } from "@/components/sections/experience"
 import { Projects } from "@/components/sections/projects"
+import { Contact } from "@/components/sections/contact"
 import { getData } from "@/lib/data"
 
 export default async function Page() {
@@ -18,6 +19,7 @@ export default async function Page() {
         <About about={data.about} />
         <ExperienceSection experience={data.experience} />
         <Projects projects={data.projects} />
+        <Contact />
       </div>
     </div>
   )
