@@ -1,4 +1,3 @@
-import { NotionBadge } from "@/components/ui/notion-badge"
 import { ThemeProvider } from "@/components/ui/theme-provider"
 import { ThemeToggle } from "@/components/ui/theme-toggle"
 import type { Metadata } from "next"
@@ -67,11 +66,6 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          {/* Delete this badge in production */}
-          <div className="fixed top-4 left-4 z-20">
-            <NotionBadge />
-          </div>
-
           <div className="fixed top-4 right-4 z-20">
             <ThemeToggle />
           </div>
