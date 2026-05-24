@@ -12,13 +12,27 @@ export function ProjectItem({
   previewLink,
 }: Project) {
   return (
-    <div className="flex items-start justify-between gap-4">
-      <div className="min-w-0 flex-1">
-        <div className="mb-1 flex items-center gap-2">
-          <h3 className="text-md text-foreground truncate leading-tight font-medium">
-            {title}
-          </h3>
-          <div className="flex shrink-0 gap-1">
+    <div className="flex flex-col overflow-hidden rounded-3xl border border-border bg-background/90 shadow-sm md:flex-row md:gap-4">
+      <div className="relative flex h-56 items-center justify-center overflow-hidden rounded-t-3xl border-b border-border bg-muted/70 p-4 dark:bg-slate-950/70 md:h-auto md:w-1/2 md:rounded-l-3xl md:rounded-tr-none md:border-r md:border-b-0">
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-100 via-slate-200 to-slate-300 opacity-95 dark:from-slate-900 dark:via-slate-800 dark:to-slate-700" />
+        <div className="relative z-10 flex h-full w-full flex-col items-center justify-center gap-3 text-center text-slate-950 dark:text-slate-100">
+          <div className="rounded-2xl border border-white/40 bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-slate-900 shadow-sm dark:border-slate-700 dark:bg-slate-950/80 dark:text-slate-100">
+            Project Preview
+          </div>
+          <div className="max-w-[80%] text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+            Visual placeholder for the project image or screenshot.
+          </div>
+        </div>
+      </div>
+
+      <div className="flex flex-1 flex-col gap-4 p-4 md:w-1/2">
+        <div className="flex items-start justify-between gap-3">
+          <div>
+            <h3 className="text-md text-foreground font-semibold leading-tight">
+              {title}
+            </h3>
+          </div>
+          <div className="flex gap-1">
             {previewLink && (
               <Button
                 asChild
@@ -56,17 +70,17 @@ export function ProjectItem({
           </div>
         </div>
 
-        <p className="text-muted-foreground mb-2 text-sm leading-relaxed">
+        <p className="text-muted-foreground text-sm leading-relaxed">
           {description}
         </p>
 
         {tags.length > 0 && (
-          <div className="flex flex-wrap gap-1">
+          <div className="flex flex-wrap gap-2">
             {tags.map((tech) => (
               <Badge
                 key={tech}
                 variant="secondary"
-                className="h-5 px-1.5 py-0 text-xs"
+                className="h-6 px-2 py-0 text-xs"
               >
                 {tech}
               </Badge>

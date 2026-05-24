@@ -34,9 +34,13 @@ export function ExperienceItem({
           </p>
         ))}
 
-      <p className="text-muted-foreground text-sm leading-relaxed">
-        {description}
-      </p>
+      <div className="text-muted-foreground text-sm leading-relaxed">
+        {description.map((line, index) => (
+          <div key={index}>
+            {line}
+          </div>
+        ))}
+      </div>
     </div>
   )
 }

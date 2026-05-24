@@ -4,10 +4,10 @@ export async function getAbout(): Promise<About | null> {
   // Mock data - replace with your own information
   return {
     id: "1",
-    title: "Full Stack Developer",
-    description: "I'm a passionate developer with experience building web applications. I love working with modern technologies and creating beautiful, functional user experiences.",
+    title: "Senior Software Engineer",
+    description: "I'm a Senior Software Engineer with experience in building scalable high-performance software and AI-driven products.",
     contact: "hello@example.com",
-    tags: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL"],
+    tags: ["React", "Next.js", "Node.js","Express.js","FastAPI", "AI Services", "PostgreSQL", "AWS", "Docker", "Kubernetes", "Agile Methodologies"],
     githubUrl: "https://github.com",
     linkedinUrl: "https://linkedin.com",
   }

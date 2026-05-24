@@ -14,7 +14,7 @@ export interface Experience {
   id: string
   time: string
   title: string
-  description: string
+  description: string[]
   experienceUrl?: string
   experienceName?: string
 }
